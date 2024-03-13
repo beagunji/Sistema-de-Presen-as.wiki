@@ -8,7 +8,7 @@
 ![image](https://github.com/beagunji/Sistema-de-Presen-as/assets/111396466/c307ca2d-85eb-484e-a645-75b00a8561ca)
 ![image](https://github.com/beagunji/Sistema-de-Presen-as/assets/111396466/230a9fa2-ae1b-4139-a726-e48696f8327e)
 ![image](https://github.com/beagunji/Sistema-de-Presen-as/assets/111396466/ca6e1d57-bf83-4a3b-806b-c1f23a1be604)
-![Captura de tela 2024-03-12 232412](https://github.com/beagunji/Sistema-de-Presen-as/assets/111396466/2f53d8f2-3878-411c-8019-0c03710e9783)
+![image](https://github.com/beagunji/Sistema-de-Presen-as/assets/111396466/d82893ce-001f-4b0c-9db4-3a3af4c70926)
 ![image](https://github.com/beagunji/Sistema-de-Presen-as/assets/111396466/23949d87-9430-4f5b-9c97-c2daa3e1da94)
 ![image](https://github.com/beagunji/Sistema-de-Presen-as/assets/111396466/7f1af76d-32d3-4f79-940e-1365166fe123)
 
