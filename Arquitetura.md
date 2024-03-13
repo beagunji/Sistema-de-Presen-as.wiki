@@ -15,3 +15,4 @@ Para o sistema de controle de presença da Escola Octógono, os principais compo
 * Serviço de Notificações: Encarregado de monitorar o banco de dados em busca de alunos com faltas excessivas, gerar e enviar notificações por e-mail para os pais ou responsáveis.
 
 ## Diagrama de Microserviços
+![DiagramaMicroServicos](https://github.com/beagunji/Sistema-de-Presen-as/assets/111436125/6ac45982-7182-4995-a1cf-cc675d9786ff)
